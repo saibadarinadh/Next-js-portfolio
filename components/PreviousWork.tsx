@@ -64,6 +64,31 @@ export default function PreviousWork() {
         </div>
       ),
     },
+    {
+      title: 'IntouchCX',
+      content: (
+        <div>
+          <p className="mb-4 text-xs font-normal text-neutral-200 md:text-sm">
+            <strong>Software Developer</strong> | Promoted from Junior Software Developer
+            <br />
+            Hyderabad, India · April 2025 – Present
+          </p>
+          <p className="mb-4 text-xs font-normal text-neutral-200 md:text-sm">
+            Joined IntouchCX as a Junior Software Developer and earned a promotion to Software Developer, contributing to Python automation, AI-driven solutions, enterprise application maintenance, and DevOps workflows.
+          </p>
+          <ul className="mb-4 list-disc space-y-2 pl-5 text-xs font-normal text-neutral-200 md:text-sm">
+            <li>Built Catapult onboarding automation for hierarchy mapping, authentication, and role synchronization.</li>
+            <li>Developed Python-based roster validation and processing workflows with employee mapping, duplicate detection, batch preparation, and change reporting.</li>
+            <li>Automated backend data validation and coaching report generation.</li>
+            <li>Explored local LLM and AI agent deployments using OpenClaw, Ollama, n8n, Slack automation, and browser automation.</li>
+            <li>Maintained enterprise applications and supported DevOps workflows using Docker, REST APIs, PostgreSQL, Git, Bitbucket, and Linux.</li>
+          </ul>
+          <p className="text-xs font-normal text-neutral-400 md:text-sm">
+            AI/ML &amp; GenAI: LLMs, Ollama, Qwen, Gemma, Llama · Automation: Python, n8n, browser automation · Platform: Docker, REST APIs, PostgreSQL, Git, Bitbucket, Linux · Enterprise: Catapult, EDW, Active Directory
+          </p>
+        </div>
+      ),
+    },
 
   ];
   return (
